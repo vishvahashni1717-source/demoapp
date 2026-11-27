@@ -1,0 +1,348 @@
+@import url('https://fonts.googleapis.com/css2?family=Oxanium:wght@400;700&family=Pirata+One&family=Michroma&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Nosifer&family=Butcherman&family=New+Rocker&family=Eater&family=Grenze+Gotisch:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arizonia&family=Isometra&family=Pinyon+Script&family=Playwrite+AU+VIC+Guides&family=Radio+Canada:ital,wght@0,300..700;1,300..700&family=Story+Script&display=swap');
+
+.BB63 {
+
+  font-family: "Isometra", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 50px;
+}
+
+.BB64 {
+
+  font-family: "Arizonia", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+  font-size: 50px;
+
+}
+
+.BB65 {
+
+
+
+  font-family: "Pinyon Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: #FF6A00;
+  /* text color */
+
+
+
+  font-size: 50px;
+
+}
+
+.BB57 {
+  font-family: 'UnifrakturMaguntia', cursive;
+  font-size: 50px;
+
+}
+
+.BB58 {
+  font-family: 'Nosifer', cursive;
+  font-size: 50px;
+
+}
+
+.BB59 {
+  font-family: 'Butcherman', cursive;
+  font-size: 50px;
+
+}
+
+.BB60 {
+  font-family: 'New Rocker', cursive;
+  font-size: 50px;
+
+}
+
+.BB61 {
+  font-family: 'Eater', cursive;
+  font-size: 50px;
+
+}
+
+.BB62 {
+  font-family: 'Grenze Gotisch', cursive;
+  font-size: 50px;
+
+}
+
+.BB52 {
+  font-family: 'Oxanium', sans-serif;
+  font-size: 50px;
+}
+
+.BB55 {
+  font-family: 'Pirata One', cursive;
+  font-size: 50px;
+}
+
+.BB56 {
+  font-family: 'Michroma', sans-serif;
+  font-size: 50px;
+
+}
+.q{
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 50px;
+}
+.w{
+  font-family: monospace;
+  font-size: 50px;
+}
+.e{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 50px;
+}
+
+
+
+
+
+.toto {
+  display: flex;
+  justify-content: center;
+  color: #FF6A00;
+  background-color: black;
+}
+
+.wordChange {
+  margin-right: 60px;
+}
+
+.wordChange1 {
+  margin-right: 60px;
+}
+
+
+
+.button {
+  transition: transform 0.3s ease;
+}
+
+.button:hover {
+  transform: scale(1.1);
+}
+
+@keyframes bounce {
+
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-30px);
+  }
+
+  90% {
+    transform: translateY(-15px);
+  }
+}
+
+.bounce {
+  animation: bounce 2s infinite;
+}
+
+@keyframes wave {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  20% {
+    transform: rotate(20deg);
+  }
+
+  40% {
+    transform: rotate(-15deg);
+  }
+
+  60% {
+    transform: rotate(10deg);
+  }
+
+  80% {
+    transform: rotate(-5deg);
+  }
+
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.wave {
+  display: inline-block;
+  animation: wave 2s infinite;
+  transform-origin: 70% 70%;
+  /* pivot point */
+}
+
+@keyframes orbit {
+  0% {
+    transform: rotate(0deg) translateX(50px) rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg) translateX(50px) rotate(-360deg);
+  }
+}
+
+.orbit {
+  display: inline-block;
+  animation: orbit 4s linear infinite;
+
+}
+
+/* App.css */
+.wordChange::after {
+  content: "T";
+  animation: changeWords 5s linear infinite;
+  
+  font-size: 150px;
+
+
+}
+
+@keyframes changeWords {
+  0% {    content: "T  ";     font-family: "Isometra", serif;}
+  10% { content: "T  ";   font-family: "Pinyon Script", cursive;}
+  20% {content: "T ";  font-family: 'UnifrakturMaguntia', cursive; }
+  30% {content: "T";  font-family: 'cursive'}
+  40% {content: "T  "; font-family: 'Nosifer', cursive;}
+  50% { content: "T  ";   font-family: 'Butcherman', cursive; }
+  60% { content: "T  ";    font-family: 'New Rocker', cursive;}
+  70% {    content: "T  ";   font-family: 'Eater', cursive; }
+  80% {    content: "T  ";    font-family: 'Pirata One', cursive }
+  90% {    content: "T  ";    font-family: cursive }
+  100% {    content: "T  ";    font-family:  "Isometra", serif;}
+}
+
+.wordChange1::after {
+  content: "T";
+  animation: changeWords1 5s linear infinite;
+  font-size: 150PX;
+
+}
+
+@keyframes changeWords1 {
+
+ 
+  0% {content: "V";  font-family: 'cursive'}
+  16% {content: "V  "; font-family: 'Nosifer', cursive;}
+  26% { content: "V  ";   font-family: 'Butcherman', cursive; }
+  36% { content: "V  ";    font-family: 'New Rocker', cursive;}
+  46% {    content: "V  ";   font-family: 'Eater', cursive; }
+  56% {    content: "V  ";    font-family: 'Pirata One', cursive }
+  66% {    content: "V  ";    font-family: cursive }
+  76% {    content: "V  ";    font-family:  "Isometra", serif;}
+  86% {    content: "V  ";     font-family: "Isometra", serif;}
+  96% { content: "V  ";   font-family: "Pinyon Script", cursive;}
+  106% {content: "V";  font-family: 'UnifrakturMaguntia', cursive; }
+
+}
+
+.wordChange2::after {
+  content: "T";
+  animation: changeWords2 5s linear infinite;
+  font-size: 150PX;
+
+}
+
+@keyframes changeWords2 {
+  
+  0% { content: "A  ";    font-family: 'New Rocker', cursive;}
+  13% {    content: "A  ";   font-family: 'Eater', cursive; }
+  23% {    content: "A  ";    font-family: 'Pirata One', cursive }
+  33% {    content: "A  ";    font-family: cursive }
+  43% {    content: "A  ";    font-family:  "Isometra", serif;}
+  53% { content: "A  ";   font-family: "Pinyon Script", cursive;}
+  63% {content: "A";  font-family: 'UnifrakturMaguntia', cursive; }
+  73% {content: "A";  font-family: 'cursive'}
+  83% {content: "A  "; font-family: 'Nosifer', cursive;}
+  93% { content: "A  ";   font-family: 'Butcherman', cursive; }
+  103% {    content: "A  "; font-family: 'New Rocker', cursive;}
+
+}
+
+.wordChange {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.wordChange1 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.wordChange2 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.bigLetter {
+  font-size: 30rem;
+  /* bigger size */
+  color: red;
+}
+
+.glitch {
+  position: relative;
+  color: white;
+  font-size: 2rem;
+  animation: glitch 1s infinite;
+}
+
+@keyframes glitch {
+  0% {
+    text-shadow: 2px 2px #FF6A00;
+  }
+
+  25% {
+    text-shadow: -2px -2px #FFD700;
+  }
+
+  50% {
+    text-shadow: 2px -2px #FF6A00;
+  }
+
+  75% {
+    text-shadow: -2px 2px #FFD700;
+  }
+
+  100% {
+    text-shadow: 0 0 5px #FF6A00;
+  }
+}
+.navbar {
+  background-color: #333;
+  padding: 12px;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-btn {
+  background: #007bff;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+
+.content {
+  padding: 20px;
+}

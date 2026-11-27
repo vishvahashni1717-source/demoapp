@@ -1,0 +1,279 @@
+.primordialsoup {
+    height: 150vh;
+    width: 220vh;
+    background: radial-gradient(ellipse at center, #101b3b 0%, #050817 50%, #010208 100%);
+    z-index: 2;
+    animation: appearx 2s ease;
+}
+
+.movedown h1 {
+    font-family: 'Orbitron';
+    letter-spacing: 20px;
+    color: #a78bfa;
+    font-size: 50px;
+    text-shadow: 20px 10px 35px #714cff;
+    margin-bottom: 20px;
+}
+
+.bodies {
+    font-family: 'pirata one';
+    letter-spacing: 10px;
+    color: #a78bfa;
+    margin-top: 50px;
+    font-size: 30px;
+    margin-bottom: 120px;
+}
+
+@keyframes appearx {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.movedown {
+    margin-top: 13vh;
+}
+
+.thesun {
+    height: 70px;
+    width: 70px;
+    position: absolute;
+    border-radius: 50%;
+    box-shadow: 0 0 40px #ff9d00, 0 0 90px orange;
+    background: radial-gradient(ellipse at center, yellow 0%, orange 50%, red 100%);
+    margin-left: 103vh;
+    margin-top: 45vh;
+
+}
+
+.Mercuryorbit {
+    height: 150px;
+    width: 150px;
+    position: relative;
+    border: 1px solid #555;
+    border-radius: 50%;
+    animation: cclockwise 8s linear infinite;
+    right: 40px;
+    bottom: 40px;
+}
+
+@keyframes cclockwise {
+    from {
+
+        transform: rotate(0deg);
+    }
+
+    to {
+
+        transform: rotate(-360deg);
+    }
+}
+
+@keyframes clockwise {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.Themercury {
+    border-radius: 50%;
+    transform: translateX(-50%);
+    font-size: 11px;
+    color: #dceaff;
+    width: 15px;
+    height: 15px;
+    background: radial-gradient(circle at 30% 30%, #ddd, #777);
+    margin-left: 25px;
+    margin-top: 12px;
+}
+
+.Venusorbit {
+    height: 215px;
+    width: 215px;
+    position: relative;
+    border: 1px solid #555;
+    border-radius: 50%;
+    animation: clockwise 13s linear infinite;
+    right: 75px;
+    bottom: 220px;
+}
+
+.Thevenus {
+    border-radius: 50%;
+    transform: translateX(-50%);
+    font-size: 11px;
+    color: #dceaff;
+    width: 21px;
+    height: 21px;
+    background: radial-gradient(circle at 30% 30%, #ffe3a0, #bb6c32);
+    margin-left: 25px;
+    margin-top: 28px;
+}
+
+.Earthorbit {
+    height: 285px;
+    width: 285px;
+    position: relative;
+    border: 1px solid #555;
+    border-radius: 50%;
+    animation: cclockwise 18s linear infinite;
+    right: 110px;
+    bottom: 470px;
+}
+
+.Theearth {
+    border-radius: 50%;
+    transform: translateX(-50%);
+    font-size: 11px;
+    color: #dceaff;
+    width: 24px;
+    height: 24px;
+    background: radial-gradient(circle at 30% 30%, #9cf8ff, #1461e8, #06316b);
+    box-shadow: 0 0 12px #278cff;
+    margin-left: 35px;
+    margin-top: 38px;
+}
+
+.Marsorbit {
+    height: 355px;
+    width: 355px;
+    position: relative;
+    border: 1px solid #555;
+    border-radius: 50%;
+    animation: cclockwise 25s linear infinite;
+    right: 145px;
+    bottom: 790px;
+}
+
+.TheMars {
+    border-radius: 50%;
+    transform: translateX(-50%);
+    font-size: 11px;
+    color: #dceaff;
+    width: 20px;
+    height: 20px;
+    background: radial-gradient(circle at 30% 30%, #ffb080, #b52a18);
+    box-shadow: 0 0 12px rgb(194, 54, 54);
+    margin-left: 45px;
+    margin-top: 48px;
+}
+
+.Jupiterorbit {
+    height: 455px;
+    width: 455px;
+    position: relative;
+    border: 1px solid #555;
+    border-radius: 50%;
+    animation: cclockwise 35s linear infinite;
+    right: 195px;
+    bottom: 1190px;
+}
+
+.Thejupiter {
+    border-radius: 50%;
+    transform: translateX(-50%);
+    font-size: 11px;
+    color: #dceaff;
+    width: 48px;
+    height: 48px;
+    background: repeating-linear-gradient(0deg, #c58b58, #e5bd83 5px, #8f5736 10px, #d9a16c 15px);
+    box-shadow: 0 0 12px rgb(194, 54, 54);
+    margin-left: 45px;
+    margin-top: 38px;
+    transform: rotate(-45deg);
+}
+
+.Saturnorbit {
+    height: 545px;
+    width: 545px;
+    position: relative;
+    border: 1px solid #555;
+    border-radius: 50%;
+    animation: cclockwise 45s linear infinite;
+    right: 240px;
+    bottom: 1690px;
+}
+
+.Thesaturn {
+    border-radius: 50%;
+    transform: translateX(-50%);
+    font-size: 11px;
+    color: #dceaff;
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #ffe0a0, #b78b54);
+    margin-left: 55px;
+    margin-top: 58px;
+    transform: rotate(-45deg);
+}
+
+.Thesaturn::after {
+    content: "";
+    position: absolute;
+    width: 65px;
+    height: 19px;
+    border: 5px solid #d8b77c;
+    border-radius: 50%;
+    top: 10px;
+    left: -13px;
+    transform: rotate(-25deg);
+}
+
+.Uranusorbit {
+    height: 625px;
+    width: 625px;
+    position: relative;
+    border: 1px solid #555;
+    border-radius: 50%;
+    animation: clockwise 55s linear infinite;
+    right: 280px;
+    bottom: 2270px;
+}
+
+.Theuranus {
+    border-radius: 50%;
+    transform: translateX(-50%);
+    font-size: 11px;
+    color: #dceaff;
+    width: 31px;
+    height: 31px;
+    background: radial-gradient(circle at 30% 30%, #c2ffff, #3babbc);
+    margin-left: 75px;
+    margin-top: 78px;
+    transform: rotate(-45deg);
+}
+
+.Theneptune {
+    border-radius: 50%;
+    transform: translateX(-50%);
+    font-size: 11px;
+    color: #dceaff;
+    width: 30px;
+    height: 30px;
+    background: radial-gradient(circle at 30% 30%, #9bc8ff, #1735ad);
+    box-shadow: 0 0 12px #275cff;
+    margin-left: 85px;
+    margin-top: 88px;
+    transform: rotate(-45deg);
+}
+
+.Neptuneorbit {
+    height: 715px;
+    width: 715px;
+    position: relative;
+    border: 1px solid #555;
+    border-radius: 50%;
+    animation: cclockwise 65s linear infinite;
+    right: 325px;
+    bottom: 2940px;
+}

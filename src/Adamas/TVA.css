@@ -1,0 +1,497 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+ background: #03030b;  margin: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Oxanium:wght@400;700&family=Pirata+One&family=Michroma&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Nosifer&family=Butcherman&family=New+Rocker&family=Eater&family=Grenze+Gotisch:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arizonia&family=Isometra&family=Pinyon+Script&family=Playwrite+AU+VIC+Guides&family=Radio+Canada:ital,wght@0,300..700;1,300..700&family=Story+Script&display=swap');
+
+
+.toto {
+  width: 101.5vw;
+  height: 27vw;
+  position: relative;
+  left: 50%;
+  margin-left: -50vw;
+  display: flex;
+  justify-content: center;
+  color: #02030a;
+       background: linear-gradient(  to bottom,  #000000,  #14213d,  #1d3557,  #000814);
+}
+
+.wordChange {
+  margin-right: 60px;
+  margin-top: 60px;
+}
+
+.wordChange1 {
+  margin-right: 60px;
+    margin-top: 60px;
+
+}
+.wordChange2{
+    margin-top: 60px;
+
+}
+
+.wordChange::after {
+  content: "S";
+  animation: changeWords 5s linear infinite;
+  font-size: 150px;
+}
+
+@keyframes changeWords {
+  0% {
+    content: "S  ";
+    font-family: "Isometra", serif;
+  }
+
+  10% {
+    content: "S  ";
+    font-family: "Pinyon Script", cursive;
+  }
+
+  20% {
+    content: "S ";
+    font-family: 'UnifrakturMaguntia', cursive;
+  }
+
+  30% {
+    content: "S";
+    font-family: 'cursive'
+  }
+
+  40% {
+    content: "S  ";
+    font-family: 'Nosifer', cursive;
+  }
+
+  50% {
+    content: "S  ";
+    font-family: 'Butcherman', cursive;
+  }
+
+  60% {
+    content: "S  ";
+    font-family: 'New Rocker', cursive;
+  }
+
+  70% {
+    content: "S  ";
+    font-family: 'Eater', cursive;
+  }
+
+  80% {
+    content: "S  ";
+    font-family: 'Pirata One', cursive
+  }
+
+  90% {
+    content: "S  ";
+    font-family: cursive
+  }
+
+  100% {
+    content: "S  ";
+    font-family: "Isometra", serif;
+  }
+}
+
+.wordChange1::after {
+  content: "T";
+  animation: changeWords1 5s linear infinite;
+  font-size: 150PX;
+
+}
+
+@keyframes changeWords1 {
+
+
+  0% {
+    content: "V";
+    font-family: 'cursive'
+  }
+
+  16% {
+    content: "V  ";
+    font-family: 'Nosifer', cursive;
+  }
+
+  26% {
+    content: "V  ";
+    font-family: 'Butcherman', cursive;
+  }
+
+  36% {
+    content: "V  ";
+    font-family: 'New Rocker', cursive;
+  }
+
+  46% {
+    content: "V  ";
+    font-family: 'Eater', cursive;
+  }
+
+  56% {
+    content: "V  ";
+    font-family: 'Pirata One', cursive
+  }
+
+  66% {
+    content: "V  ";
+    font-family: cursive
+  }
+
+  76% {
+    content: "V  ";
+    font-family: "Isometra", serif;
+  }
+
+  86% {
+    content: "V  ";
+    font-family: "Isometra", serif;
+  }
+
+  96% {
+    content: "V  ";
+    font-family: "Pinyon Script", cursive;
+  }
+
+  106% {
+    content: "V";
+    font-family: 'UnifrakturMaguntia', cursive;
+  }
+
+}
+
+.wordChange2::after {
+  content: "T";
+  animation: changeWords2 5s linear infinite;
+  font-size: 150PX;
+
+}
+
+@keyframes changeWords2 {
+
+  0% {
+    content: "A  ";
+    font-family: 'New Rocker', cursive;
+  }
+
+  13% {
+    content: "A  ";
+    font-family: 'Eater', cursive;
+  }
+
+  23% {
+    content: "A  ";
+    font-family: 'Pirata One', cursive
+  }
+
+  33% {
+    content: "A  ";
+    font-family: cursive
+  }
+
+  43% {
+    content: "A  ";
+    font-family: "Isometra", serif;
+  }
+
+  53% {
+    content: "A  ";
+    font-family: "Pinyon Script", cursive;
+  }
+
+  63% {
+    content: "A";
+    font-family: 'UnifrakturMaguntia', cursive;
+  }
+
+  73% {
+    content: "A";
+    font-family: 'cursive'
+  }
+
+  83% {
+    content: "A  ";
+    font-family: 'Nosifer', cursive;
+  }
+
+  93% {
+    content: "A  ";
+    font-family: 'Butcherman', cursive;
+  }
+
+  103% {
+    content: "A  ";
+    font-family: 'New Rocker', cursive;
+  }
+
+}
+
+/* .wordChange {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.wordChange1 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.wordChange2 {
+  font-size: 2rem;
+  font-weight: bold;
+} */
+.pruning {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+.mainshyt {
+  text-align: center;
+  margin-top: 34px;
+  font-size: 20px;
+
+}
+
+.navbar {
+  background-color: #333;
+  padding: 12px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  position: sticky;
+  top:0;
+
+  z-index: 3;
+  
+}
+
+
+.nav-btn {
+  background: linear-gradient(0deg, rgb(175, 19, 19), #c9a227);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  background: linear-gradient(180deg, rgb(175, 19, 19), #c9a227);
+  transform: scale(1.05);
+}
+
+.content {
+  padding: 0px;
+}
+
+
+.toto2 {
+  width: 100%;
+  height: 30vh;
+  
+  box-sizing: border-box;
+  justify-content: center;
+  background-color: #02030a;
+  font-family: 'Grenze Gotisch', cursive;
+
+}
+
+.Verse {
+
+  /* background: linear-gradient(180deg, #0b3d0b, #1a5d1a, #c9a227); */
+
+
+  /* background: linear-gradient(
+  180deg in oklch,
+  oklch(0% 0 none) 0%,
+  oklch(38% 0 none) 100%
+); */
+
+/* background: linear-gradient(
+  to right in oklch,
+  oklch(14% 0.05 268) 0%,
+  oklch(25% 0.056 264) 25%,
+  oklch(34% 0.066 258) 50%,
+  oklch(52% 0.071 240) 75%,
+  oklch(70% 0.072 231) 100%
+); */
+
+/* background: color-mix(in oklch, purple 60%, black); */
+
+
+/* background: oklch(63% 0.20 269);*/
+
+
+/* background: oklab(40% 0.11 0.04); */
+
+/* background: #050816;*/
+
+/* Deep Space Linear */
+/* background: linear-gradient(
+  135deg,
+  #030712 0%,
+  #081B33 30%,
+  #1E6FFF 65%,
+  #00D9FF 100%
+); */
+
+
+/* Cinematic Nebula */
+/* background: linear-gradient(
+  135deg,
+  #050816 0%,
+  #152238 25%,
+  #3D9DFF 60%,
+  #7C4DFF 100%
+); */
+
+
+/* HDR Space Glow */
+/* background: radial-gradient(
+  circle at top right,
+  #00D9FF 0%,
+  #1E6FFF 25%,
+  #081B33 60%,
+  #030712 100%
+); */
+
+/* ok */
+/* Space + Purple Nebula */
+/* background: linear-gradient(
+  145deg,
+  #030712 0%,
+  #081B33 20%,
+  #4B32C3 55%,
+  #8A5CFF 80%,
+  #C5B3FF 100%
+); */
+
+
+/* Unreal Engine / Sci‑Fi */
+/* background: linear-gradient(
+  160deg,
+  #050816 0%,
+  #0A1F44 35%,
+  #1E6FFF 65%,
+  #59E3FF 100%
+); */
+
+
+
+  /* background:
+    radial-gradient(circle at 20% 20%, #00D9FF22 0%, transparent 35%),
+    radial-gradient(circle at 80% 30%, #8A5CFF22 0%, transparent 40%),
+    linear-gradient(135deg, #030712, #081B33, #1E6FFF); */
+
+/* Holy Tung */
+/* background: linear-gradient(
+  135deg,
+  #020617 0%,
+  #0f172a 30%,
+  #1d4ed8 70%,
+  #38bdf8 100%
+); */
+
+
+background: linear-gradient(
+  140deg,
+  #030712 0%,
+  #1e1b4b 35%,
+  #6d28d9 70%,
+  #c084fc 100%
+);
+
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  font-size: 70px;
+  margin-top: 10px;
+
+}
+.Verse1{
+
+  
+
+background: linear-gradient(
+  140deg,
+  green 35%,
+ 
+  gold 100%
+);
+
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  font-size: 50px;
+  margin-top: 10px;
+
+
+}
+
+.lol {
+  width: "400px";
+  border-radius: 50px;
+}
+
+.navbar {
+  width: 100%;
+  /* margin-left: calc(50% - 50vw); */
+  /* box-sizing: border-box; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 201px;
+  padding: 20px;
+  background-color: #02030a;
+}
+
+.nav-btn {
+  display: inline-block;
+background: linear-gradient(  145deg,  #030712 0%,  #081B33 20%,  #4B32C3 55%,  #8A5CFF 80%,  #C5B3FF 100%);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+background: linear-gradient(
+  135deg,
+  #020617 0%,
+  #0f172a 30%,
+  #1d4ed8 70%,
+  #38bdf8 100%
+);
+  transform: scale(1.1)  translateY(-5px) ;
+        box-shadow: 0 0 5px #020617,
+         0 0 10px #0f172a,
+         0 0 15px #1d4ed8,
+         0 0 20px #38bdf8;
+}
+
+.navbar2{
+  width: 100%;
+  /* margin-left: calc(50% - 50vw); */
+  /* box-sizing: border-box; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 201px;  
+  
+  padding-bottom: 40px;
+  background-color: #02030a;
+}

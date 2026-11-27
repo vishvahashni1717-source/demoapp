@@ -1,0 +1,487 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+.Universe {
+  overflow: hidden;
+  background: #02030a;
+}
+.heading {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  background:radial-gradient(circle at center, #17113a, #050817 55%, #02030a);
+}
+.starbg {
+  position: absolute;
+  inset: 0;
+  background-image:radial-gradient(white 1px, transparent 1px),radial-gradient(#8888ff 1px, transparent 1px);
+  background-size: 100px 100px, 140px 140px;
+  animation: starMov 30s linear infinite;
+  opacity: 0.4
+}
+
+@keyframes starMov {
+  from { background-position: 0 0, 0 0; }
+  to { background-position: 500px 500px, -300px 300px; }
+}
+.headcont{
+  z-index: 2;
+  animation: appea 2s ease;
+}
+@keyframes appea {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.journey {
+      letter-spacing: 20px;
+      color: #a78bfa;
+      font-size: 14px;
+      margin-top: 50px;
+}
+.headcont h1{
+    font-family: 'Orbitron';
+    letter-spacing: 20px;
+    color: #a78bfa;
+    font-size: 50px;
+    text-shadow: 20px 10px 35px #714cff;
+}
+.headcont h2{
+          font-family: 'pirata one';
+          letter-spacing: 10px;
+           color: #a78bfa;
+          margin-top: 50px;
+}
+.dora {
+      display: inline-block;
+      margin-top: 35px;
+      padding: 15px 35px;
+      color: white;
+      border: 1px solid #8b70ff;
+      text-decoration: none;
+      letter-spacing: 3px;
+      transition: 0.4s;
+}
+.dora:hover {
+      background: #8b70ff;
+      box-shadow: 0 0 30px #8b70ff;
+      transform: scale(0.9);
+      box-shadow: 0 0 30x #17113a;
+}
+.evolution{
+    font-family: 'Orbitron';
+    margin-top: 50px;
+    letter-spacing: 20px;
+    color: #aaa;
+    text-shadow: 20px 10px 35px #714cff;
+}
+.subcont{
+    margin-top: 200px;
+}
+.expansion{
+    margin-left: 40px;
+    position:relative;
+    height: 50vh;
+}
+.bang{
+    position: absolute;
+    margin-left: 1060px;
+    margin-top: 100px;
+}
+.explode {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: white;
+      box-shadow:    0 0 30px white,    0 0 80px #ffae42,    0 0 150px #ff4c20,    0 0 250px #ff2929;
+      animation: bigBang 4s ease-in-out infinite;
+}
+.Ucore {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: white;
+}
+@keyframes bigBang {
+  0%, 100% {
+    transform: scale(0.5);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(3);
+    opacity: 1;
+  }
+}
+.jb{
+    position: absolute;
+    margin-left: 600px;
+    margin-bottom: 200px;
+    color: black;
+}
+.cdes{
+    font-size: 17px;
+    font-family:'Orbitron' ;
+    letter-spacing: 2px;
+    color:#8888ff;
+    margin-right: 350px;
+}
+.base{
+    height: 50vh;
+    z-index: 2;
+}
+.atomic{
+    color: white;
+    margin-right: 140px;
+}
+.n1{
+      width: 23px;
+      height: 23px;
+      background: radial-gradient(circle at 30% 30%, #14191a, #566686, #67a0eb); 
+      position: absolute;
+      border: 0.1px solid black;
+      margin-left: 1180px;
+      margin-top: 150px;
+      border-radius: 50%;
+      animation: animn1 0.7s infinite alternate;
+      box-shadow:    0 0 30px white,    0 0 80px #ffae42,    0 0 150px #ff4c20,    0 0 250px #ff2929;
+}
+@keyframes animn1 {
+  from { opacity: 0.5; transform: scale(0.5); }
+  to { opacity: 1; transform: scale(1); }
+}
+.eorbit1{
+    width: 180px;
+    height: 180px;
+    border:2px solid #8888ff;
+    position: absolute;
+    margin-left: 1100px;
+    margin-top: 70px;
+    border-radius: 50%;
+    box-shadow: 0 0 30x #17113a;
+    animation: eorbi 3s  infinite linear;
+}
+.electro1{
+    width: 18px;
+    height: 18px;
+    background: #ff2929;
+    position: relative;
+    margin-left: 98px;
+    margin-top: 2px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #ffe3a0, #ff2929);
+}
+@keyframes eorbi {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+    
+}
+.eorbit2{
+    width: 280px;
+    height: 280px;
+    border:2px solid #8888ff;
+    position: absolute;
+    margin-left: 1050px;
+    margin-top: 25px;
+    border-radius: 50%;
+    box-shadow: 0 0 30x #17113a;
+    animation: eorbi 5s  infinite linear;
+}
+.eelectro1{
+    width: 18px;
+    height: 18px;
+    position: absolute;
+    margin-left: 260px;
+    margin-top: 140px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #ffe3a0, #ff2929);
+
+}
+.eelectro2{
+    width: 18px;
+    height: 18px;
+    background: #ff2929;
+    position: absolute;
+    margin-right: 100px;
+    margin-top:140px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #ffe3a0, #ff2929);
+}
+@keyframes eorbi {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+.narm1{
+   width: 120px;
+   height: 40px;
+   border:2px solid grey;
+   position: absolute;
+   margin-left: 1130px;
+   margin-top: 140px;
+   border-radius: 50%;
+   box-shadow: 0 0 30x #17113a;
+   transform: rotate(45deg);
+   animation: eorbi 5s  infinite linear;
+}
+.narm2{
+    width: 120px;
+    height: 40px;
+    border:2px solid grey;
+    position: absolute;
+    margin-left: 1130px;
+    margin-top: 140px;
+    border-radius: 50%;
+    box-shadow: 0 0 30x #17113a;
+    transform: rotate(135deg);
+    animation: animnarm2 4s  infinite linear;
+}
+@keyframes animnarm2 {
+  from { opacity: 0.2; transform: rotate(360deg); }
+  to { opacity: 1; transform: rotate(0deg); }
+}
+.atomicdes{
+    font-size: 15px;
+    font-family:'Orbitron' ;
+    letter-spacing: 2px;
+    color:#8888ff;
+    margin-right: 350px;
+    margin-top: 100px;
+}
+.thirdone{
+    height: 50vh;
+}
+.s1{
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    box-shadow: 0 0 15px white, 0 0 30px #ffd27d;
+    animation: twinkle 2s infinite alternate;
+    margin-left: 480px;
+    margin-top: 250px;
+    background: #8888ff;
+}
+.s2{
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    box-shadow: 0 0 15px white, 0 0 30px #ffd27d;
+    animation: twinkle 2s infinite alternate;
+    margin-left: 530px;
+    margin-top: 220px;
+    background: #ff4c20;
+}
+.s3{
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    box-shadow: 0 0 15px white, 0 0 30px #ffd27d;
+    animation: twinkle 2s infinite alternate;
+    margin-left: 495px;
+    margin-top:180px;
+    background: #ffae42;
+}
+.s4{
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    box-shadow: 0 0 15px white, 0 0 30px #ffd27d;
+    animation: twinkle 2s infinite alternate;
+    margin-left: 400px;
+    margin-top: 230px;
+    background: #050817;
+}
+.s5{
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    box-shadow: 0 0 15px white, 0 0 30px #ffd27d;
+    animation: twinkle 2s infinite alternate;
+    margin-left: 500px;
+    margin-top: 100px;
+    background: green;
+}
+.s6{
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    box-shadow: 0 0 15px white, 0 0 30px #ffd27d;
+    animation: twinkle 2s infinite alternate;
+    margin-left: 460px;
+    margin-top: 140px;
+    background: yellow;
+}
+.s7{
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    box-shadow: 0 0 15px white, 0 0 30px #ffd27d;
+    animation: twinkle 2s infinite alternate;
+    margin-left: 445px;
+    margin-top: 55px;
+    background: blue;
+}
+.s8{
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    box-shadow: 0 0 15px white, 0 0 30px #ffd27d;
+    animation: twinkle 2s infinite alternate;
+    margin-left: 400px;
+    margin-top: 110px;
+    background: white;
+}
+@keyframes twinkle {
+  from { opacity: 0.2; transform: scale(0.5); }
+  to { opacity: 1; transform: scale(2); }
+}
+.stardes{
+    font-size: 15px;
+    position: absolute;
+    font-family:'Orbitron' ;
+    letter-spacing: 2px;
+    color:#8888ff;
+    margin-left: 200px;
+    margin-top: 70px;
+}
+.Milkyway{
+    height: 50vh;
+    position: relative;
+}
+.bh{
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    position: absolute;
+    background: #02030a;
+    margin-left: 1150px;
+    margin-top: 20px;
+    z-index: 1;
+    box-shadow:    0 0 30px white,    0 0 80px #ffae42,   0 0 150px #ff4c20,    0 0 250px #ff2929;
+}
+.galarm1{
+    height: 60px;
+    width: 220px;
+    border-radius: 50%;
+    background: #02030a;
+    border: 1px solid grey;
+    margin-left: 1050px;
+    margin-top: 200px;
+    animation: armswing 5s infinite linear ;
+    z-index: -1;
+}
+@keyframes armswing {
+    from{
+        transform: rotate(0deg);
+        }
+    to{
+        transform: rotate(360deg);
+      }
+}
+.Gdes{
+    font-size: 15px;
+    position: absolute;
+    font-family:'Orbitron' ;
+    letter-spacing: 2px;
+    color:#8888ff;
+    margin-left: 50px;
+    bottom: 170px;
+}
+.earthimg{
+    border-radius: 50%;
+    height:60px;
+    width: 60px;;
+}
+.sunimg{
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.idkss{
+    height: 50vh;
+    position: relative;
+}
+.sunboi{
+    height: 60px;
+    width: 60px;
+    position: absolute;
+    margin-left: 1080px;
+    margin-top: 80px;
+    border-radius: 50%;
+}
+.earth5orbit{
+    width: 280px;
+    height: 280px;
+    border:2px solid #8888ff;
+    position: absolute;
+    margin-left: 1000px;
+    margin-bottom: 125px;
+    border-radius: 50%;
+    animation: eorbi 5s  infinite linear;
+    box-shadow: 0 0 30x #17113a;
+    z-index: 1;
+}
+.earthean{
+     height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    margin-left: 50px;
+    z-index: 2;
+}
+.moonorbitidk{
+    width: 120px;
+    height: 120px;
+    border:2px solid wheat;
+    position: absolute;
+    right: 140px;
+    bottom: 185px;
+    border-radius: 50%;
+    box-shadow: 0 0 30x #17113a;
+   animation: eorbi 3s  infinite linear;
+}
+.moonidk{
+      width: 25px;
+      height: 25px;
+      background: white;
+      border-radius: 50%;
+      margin-top: 10px;
+      background: radial-gradient(circle at 30% 30%, wheat, white, #14191a); 
+}
+.ssdes{
+    font-size: 15px;
+    position: absolute;
+    font-family:'Orbitron' ;
+    letter-spacing: 2px;
+    color:#8888ff;
+    margin-left: 150px;
+}

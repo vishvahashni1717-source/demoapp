@@ -1,0 +1,275 @@
+.pulsar-scene {
+  position: relative;
+  width: 100%;
+  height: 320px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at center, #10254b, #050816 70%);
+}
+
+.pulsar-star {
+  z-index: 2;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 18px 8px #8eeaff, 0 0 55px 22px #3ca9ff;
+  animation: pulsar-flash 1.2s ease-in-out infinite;
+}
+
+.pulsar-core {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: white;
+}
+
+.pulsar-beam {
+  position: absolute;
+  left: 50%;
+  top: 53%;
+  width: 420px;
+  height: 24px;
+  margin-left: -210px;
+  margin-top: -17px;
+  background: linear-gradient(90deg, transparent, #75eaffaa, #fff, #75eaffaa, transparent);
+  filter: blur(3px);
+  animation: pulsar-spin 0.5s linear infinite;
+}
+
+.pulsar-beam--two {
+  transform: rotate(90deg);
+}
+
+.pulsar-orbit {
+  position: absolute;
+  width: 170px;
+  height: 170px;
+  border: 1px solid #61dfff55;
+  border-radius: 50%;
+  animation: pulsar-orbit 5s linear infinite;
+}
+
+.pulsar-orbit--two {
+  width: 230px;
+  height: 230px;
+  animation-direction: reverse;
+}
+
+@keyframes pulsar-spin 
+{
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes pulsar-orbit {
+  to { transform: rotate(360deg) scaleY(0.45); }
+}
+
+@keyframes pulsar-flash {
+  50% {
+    opacity: 0.55;
+    box-shadow: 0 0 8px 4px #8eeaff, 0 0 28px 12px #3ca9ff;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pulsar-scene *,
+  .pulsar-scene *::before,
+  .pulsar-scene *::after {
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+  }
+}
+.wormhole-scene {
+  position: relative;
+  width: 100%;
+  height: 320px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at center, #24103c, #050510 70%);
+  perspective: 600px;
+}
+
+.wormhole-stars {
+  position: absolute;
+  inset: 0;
+  opacity: 0.8;
+  background-image:
+    radial-gradient(2px 2px at 15% 25%, white 50%, transparent),
+    radial-gradient(1px 1px at 75% 20%, white 50%, transparent),
+    radial-gradient(2px 2px at 35% 78%, #b9eaff 50%, transparent),
+    radial-gradient(1px 1px at 85% 70%, white 50%, transparent),
+    radial-gradient(1px 1px at 52% 15%, white 50%, transparent);
+  background-size: 180px 150px;
+  animation: wormhole-drift 8s linear infinite;
+}
+
+.wormhole-tunnel {
+  position: relative;
+  width: 190px;
+  height: 190px;
+  transform-style: preserve-3d;
+  transform: rotateX(62deg);
+}
+
+.wormhole-ring {
+  position: absolute;
+  inset: 0;
+  border: 5px solid #b85cff;
+  border-radius: 50%;
+  box-shadow: 0 0 18px #c757ff, inset 0 0 18px #7b40ff;
+  animation: wormhole-pull 2.4s ease-in infinite;
+}
+
+.wormhole-ring--two {
+  animation-delay: 0.8s;
+  border-color: #45e8ff;
+}
+
+.wormhole-ring--three {
+  animation-delay: 1.6s;
+  border-color: #ff63c3;
+}
+
+.wormhole-center {
+  position: absolute;
+  inset: 28%;
+  border-radius: 50%;
+  background: #020208;
+  box-shadow: 0 0 35px 12px #8e39ff;
+}
+
+@keyframes wormhole-pull {
+  0% {
+    transform: translateZ(-100px) scale(1.5);
+    opacity: 0;
+  }
+  35% { opacity: 1; }
+  100% {
+    transform: translateZ(100px) scale(0.25);
+    opacity: 0;
+  }
+}
+
+@keyframes wormhole-drift {
+  to { background-position: 180px 150px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wormhole-scene *,
+  .wormhole-scene *::before,
+  .wormhole-scene *::after {
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+  }
+}
+.blackhole-scene {
+  position: relative;
+  width: 100%;
+  height: 320px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at center, #171323, #030309 70%);
+  perspective: 700px;
+}
+
+.blackhole-core {
+  z-index: 3;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: #000;
+  box-shadow: 0 0 30px 15px #000, 0 0 70px 25px #03030a;
+}
+
+.blackhole-disk {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 270px;
+  height: 90px;
+  margin-left: -135px;
+  margin-top: -45px;
+  border-radius: 50%;
+  transform: rotateX(68deg);
+  background: conic-gradient(
+    from 0deg,
+    transparent,
+    #ffcf69,
+    #ff5d32,
+    #b74cff,
+    #54cfff,
+    transparent
+  );
+  filter: blur(7px);
+  animation: blackhole-spin 3s linear infinite;
+}
+
+.blackhole-disk--outer {
+  width: 340px;
+  height: 120px;
+  margin-left: -170px;
+  margin-top: -60px;
+  opacity: 0.8;
+  filter: blur(12px);
+  animation-duration: 7s;
+  animation-direction: reverse;
+}
+
+.blackhole-disk--inner {
+  z-index: 4;
+  width: 210px;
+  height: 55px;
+  margin-left: -105px;
+  margin-top: -27px;
+  filter: blur(3px);
+}
+
+.blackhole-lensing {
+  position: absolute;
+  z-index: 2;
+  width: 150px;
+  height: 150px;
+  border: 3px solid #ffd68a;
+  border-radius: 50%;
+  box-shadow: 0 0 24px #ff9e43, inset 0 0 18px #ff9e43;
+  animation: blackhole-lens 3s ease-in-out infinite;
+}
+
+.blackhole-glow {
+  position: absolute;
+  width: 300px;
+  height: 100px;
+  border-radius: 50%;
+  background: #ff7b35;
+  filter: blur(45px);
+  opacity: 0.25;
+  animation: blackhole-pulse 2s ease-in-out infinite alternate;
+}
+
+@keyframes blackhole-spin {
+  to { transform: rotateX(68deg) rotateZ(360deg); }
+}
+
+@keyframes blackhole-lens {
+  50% { transform: scale(1.1); opacity: 0.7; }
+}
+
+@keyframes blackhole-pulse {
+  to { opacity: 0.5; transform: scale(1.12); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blackhole-scene *,
+  .blackhole-scene *::before,
+  .blackhole-scene *::after {
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+  }
+}

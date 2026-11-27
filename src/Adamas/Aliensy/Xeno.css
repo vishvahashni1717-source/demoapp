@@ -1,0 +1,233 @@
+.xenoheading{
+    height: 100vh;
+    font-family: 'Orbitron', sans-serif;
+    background:    radial-gradient(      ellipse at 50% 20%,      #101b3c 0%,      #080b1c 35%,      #03030b 75%    );
+    position: relative;
+    animation: sans 2s ease ;
+}
+@keyframes sans {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.explore{
+      color: #8caeff;
+      letter-spacing: 5px;
+      font-size: 15px;
+      padding: 30px;
+}
+.are{
+    font-size: 115px;
+    text-shadow: 20px 5px 25px #714cff;
+    color: wheat;
+    line-height: 1.05;
+    letter-spacing: 5px;
+    padding-top: 30px;
+}
+.alone{
+    color: transparent;
+    -webkit-text-stroke: 2px #83aaff;
+    font-size: 150px;
+    text-shadow: 0 0 35px #486dff55;
+}
+.crimsons,
+.crimsons2,
+.crimsons3 {
+  position: absolute;
+  inset: 0px;
+  pointer-events: none;
+  z-index: 0;
+  margin-top: 100px;
+}
+.crimsons {
+  background-image:radial-gradient(2px 2px at 20px 30px, white, transparent),    radial-gradient(2px 2px at 150px 80px, #8daaff, transparent),    radial-gradient(1px 1px at 250px 200px, white, transparent),    radial-gradient(2px 2px at 400px 100px, white, transparent);
+  background-size: 450px 300px;
+  animation: starMove 100s linear infinite;
+}
+.crimsons2 {
+  background-image:    radial-gradient(1px 1px at 100px 100px, white, transparent),    radial-gradient(2px 2px at 200px 250px, #8d9fff, transparent);
+  background-size: 300px 350px;
+  animation: starMove 150s linear infinite reverse;
+}
+.crimsons3 {
+  background-image:radial-gradient(2px 2px at 50px 50px, white, transparent);
+  background-size: 200px 200px;
+  animation: twinkle 3s infinite alternate;
+}
+@keyframes starMove {
+  from {
+    transform: translateY(0);
+  }
+ to {
+    transform: translateY(-500px);
+  }
+}
+@keyframes twinkle {
+  from {
+    opacity: 0.2;
+  }
+
+  to {
+    opacity: 0.9;
+  }
+}
+.question{
+    color: grey;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+.xenodes{
+    height: 100vh;
+    background: linear-gradient(135deg,#030712 0%,#081B33 30%,#123d88 65%,#0d8297 100%);
+    letter-spacing: 2px;
+}
+.xenodes1{
+    padding-top: 120px;
+    font-size: 30px;
+    letter-spacing:2px ;
+    font-family: 'Orbitron', sans-serif;
+    color: #8fb8ff;
+}
+.xenodes2{
+    font-size: 30px;
+    letter-spacing:2px ;
+    font-family: 'Orbitron', sans-serif;
+    color: #8fb8ff;
+}
+.statss-grid {
+        display: grid;
+        font-family: 'Orbitron', sans-serif;
+        grid-template-columns: repeat(4   , 1fr);
+        gap: 20px;
+        min-width: 220vh;
+        padding-left: 20px;
+        padding-top: 100px;
+        gap: 50px;
+        font-family: 'Orbitron';
+}
+.stats-card {
+  background: linear-gradient(    145deg,    #2c3e6e,    #090d1b  );
+  width: 250px;
+  border: 1px solid #536b9a45;
+  padding: 35px 15px;
+  text-align: center;
+  margin-left: 20px;
+  transition: 0.4s;
+  border-radius: 10px;
+}
+.stats-card:hover {
+  transform: translateY(-10px);
+  border-color: #80aaff;
+  box-shadow: 0 0 30px #456bff30;
+}
+.stats-card span {
+  font-size: 40px;
+}
+.stats-card h3 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 21px;
+  color: #8fb8ff;
+  margin: 20px 0 10px;
+}
+.stats-card p {
+  color: #a6b1ca;
+  font-size: 17px;
+}
+.para{
+       height: 100vh;
+       background: linear-gradient(  135deg,  #020024,  #090979,  #000000);
+       font-family: 'Orbitron', sans-serif;
+       letter-spacing: 3px;
+}
+.where{
+    color: #90b2ff;
+    font-size: 50px;
+    padding-top: 100px;
+}
+.yeah{
+    font-size: 20px;
+    color:rgb(20, 218, 20);
+}
+.yeah2{
+    font-size: 20px;
+    color:gray;
+    padding-top: 30px;
+}
+.fermi{
+    color: transparent;
+    -webkit-text-stroke: 2px #83aaff;
+    font-size: 100px;
+    text-shadow: 0 0 35px #486dff55;
+    animation: femi 1s infinite linear ease-in delay iteration-count direction fill-mode;
+    text-shadow: 20px 15px 20px red;
+}
+.paradox-box {
+  text-align: center;
+  background: linear-gradient(    145deg,    #1a2443,    #080c19  );
+  border: 1px solid #526ba0;
+  padding: 50px;
+  margin: 40px 0;
+}
+.paradox-icon {
+  font-size: 65px;
+  animation: twinkle 3s infinite alternate;
+}
+.paradox-box h3 {
+  font-family: 'Orbitron', sans-serif;
+  color: #91b3ff;
+  margin: 20px 0;
+}
+.paradox-box p {
+  color: #aebbd4;
+  font-size: 19px;
+  line-height: 1.8;
+  max-width: 750px;
+  margin: auto;
+}
+.six{
+  font-size: 50px;
+  font-family: 'New Rocker';
+  color: crimson;
+}
+.fermi-grid {
+  display: grid;
+  font-family: 'Orbitron', sans-serif;
+  grid-template-columns: repeat(3  , 1fr);
+  gap: 20px;
+  padding-top: 100px;
+  padding-left: 40px;
+  gap: 50px;
+  font-family: 'Orbitron';
+}
+.fermi-card {
+  background: linear-gradient(    145deg,    #2c3e6e,    #090d1b  );
+  width: 380px;
+  border: 1px solid #536b9a45;
+  padding: 35px 15px;
+  text-align: center;
+  transition: 0.4s;
+  border-radius: 10px;
+}
+.fermi-card:hover {
+  transform: translateY(-10px);
+  border-color: #80aaff;
+  box-shadow: 0 0 30px #456bff30;
+}
+.fermi-card span {
+  font-size: 40px;
+}
+.fermi-card h3 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 21px;
+  color: #8fb8ff;
+  margin: 20px 0 10px;
+}
+.fermi-card p {
+  color: #a6b1ca;
+  font-size: 17px;
+}

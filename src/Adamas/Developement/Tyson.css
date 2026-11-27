@@ -1,0 +1,766 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap');
+
+.Swarm {
+    font-family: 'Orbitron', sans-serif;
+}
+
+.ty-intro {
+    min-height: 140vh;
+    min-width: 220vh;
+    background: radial-gradient(circle at 10% 20%, #00D9FF22 0%, transparent 35%), radial-gradient(circle at 90% 80%, rgb(189, 22, 22) 0%, transparent 35%);
+    font-family: 'Orbitron', sans-serif;
+    animation: yaynot 2s ease;
+}
+
+@keyframes yaynot {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.frame0 {
+    color: #f77a06;
+    padding-top: 100px;
+    font-size: 25px;
+    letter-spacing: 4px;
+}
+
+.frame {
+    color: #f77a06;
+    padding-top: 10px;
+    font-size: 25px;
+    letter-spacing: 4px;
+}
+
+.niko {
+    color: transparent;
+    animation: nikoman 3s ease-in-out infinite;
+}
+
+@keyframes nikoman {
+    0% {
+        -webkit-text-stroke: 1px #00ff9d;
+    }
+
+    25% {
+        -webkit-text-stroke: 1px #ffae00;
+        transform: translateY(-10px);
+    }
+
+    50% {
+        -webkit-text-stroke: 1px #c77dff;
+        transform: translateY(10px);
+    }
+
+    75% {
+        -webkit-text-stroke: 1px #00d4ff;
+        transform: translateY(-10px);
+    }
+
+    100% {
+        -webkit-text-stroke: 1px #00ff9d;
+    }
+}
+
+.frame-1 {
+    color: #f77a06;
+    padding-top: 100px;
+    font-size: 35px;
+    letter-spacing: 4px;
+    font-family: 'Grenze Gotisch', cursive;
+}
+
+.frame2 {
+    color: #f77a06;
+    font-size: 25px;
+    letter-spacing: 3px;
+    margin-top: 50px;
+}
+
+.frame3 {
+    color: #c77dff;
+    font-size: 25px;
+    letter-spacing: 3px;
+    margin-top: 50px;
+}
+
+.ENERGIFIER {
+    animation: aE 2s linear infinite;
+}
+
+@keyframes aE {
+    0% {
+        color: rgb(82, 3, 3);
+        opacity: 0.9;
+    }
+
+    50% {
+        color: red;
+        opacity: 1;
+    }
+
+    100% {
+        color: rgb(82, 3, 3);
+        opacity: 0.9;
+    }
+
+}
+
+.intro {
+    color: crimson;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 2vh;
+    padding-top: 60px;
+    animation: asca 2s infinite ease;
+    text-shadow: 0 0 25px crimson;
+}
+
+.thescale {
+    color: black;
+    letter-spacing: 2vh;
+    padding-top: 20px;
+    font-size: 90px;
+    animation: ascale 3s infinite ease-in-out;
+}
+
+@keyframes ascale {
+    0% {
+        -webkit-text-stroke: 4px #00ff9d;
+
+    }
+
+    25% {
+        -webkit-text-stroke: 4px #ffae00;
+        transform: translateY(-10px);
+    }
+
+    50% {
+        -webkit-text-stroke: 4px #c77dff;
+        transform: translateY(10px);
+    }
+
+    75% {
+        -webkit-text-stroke: 4px #00d4ff;
+        transform: translateY(-10px);
+    }
+
+    100% {
+        -webkit-text-stroke: 4px #00ff9d;
+    }
+}
+
+.thescal {
+    font-family: 'New Rocker', cursive;
+    color: white;
+    font-size: 3ch;
+    letter-spacing: 2vh;
+    font-size: 90px;
+    animation: ascale 3s infinite ease-in-out;
+}
+
+.ty-head {
+    min-height: 100vh;
+    min-width: 220vh;
+    background: linear-gradient(190deg, black 50%, grey 105%);
+    font-family: 'Orbitron', sans-serif;
+}
+
+.line {
+    width: 170vh;
+    height: 1vh;
+    background-color: #aaa;
+    border-radius: 10px;
+    margin-left: 160px;
+    margin-top: 250px;
+}
+
+.Typer0:hover {
+    transform: translateY(-10px);
+    border-color: #80aaff;
+    color: #00d4ff;
+    box-shadow: 0 0 30px #00d4ff;
+}
+
+.Typer1:hover {
+    transform: translateY(-10px);
+    border-color: #00ff9d;
+    color: #00ff9d;
+    box-shadow: 0 0 30px #00ff9d;
+}
+
+.Typer2:hover {
+    transform: translateY(-10px);
+    border-color: #ffae00;
+    color: #ffae00;
+    box-shadow: 0 0 30px #ffae00;
+}
+
+.Typer3:hover {
+    transform: translateY(-10px);
+    border-color: #c77dff;
+    color: #c77dff;
+    box-shadow: 0 0 30px #c77dff;
+}
+
+.Typer0 {
+    position: absolute;
+    color: grey;
+    font-size: 20px;
+    letter-spacing: 3px;
+    margin-top: 50px;
+    left: 80px;
+    border: 2px solid grey;
+    border-radius: 5px;
+    width: 120px;
+    height: 60px;
+    background-color: rgba(255, 255, 255, 0.03);
+    transition: 0.3s;
+    text-align: center;
+    padding-top: 10px;
+    text-decoration: none;
+}
+
+.Typer1 {
+    color: grey;
+    font-size: 20px;
+    letter-spacing: 3px;
+    right: 800px;
+    margin-top: 350px;
+    position: absolute;
+    border: 2px solid grey;
+    border-radius: 5px;
+    width: 120px;
+    height: 60px;
+    background-color: rgba(255, 255, 255, 0.03);
+    transition: 0.3s;
+    text-align: center;
+    padding-top: 10px;
+    text-decoration: none;
+}
+
+.Typer2 {
+    color: grey;
+    font-size: 20px;
+    letter-spacing: 3px;
+    right: 455px;
+    margin-top: 50px;
+    position: absolute;
+    border: 2px solid grey;
+    border-radius: 5px;
+    width: 120px;
+    height: 60px;
+    background-color: rgba(255, 255, 255, 0.03);
+    transition: 0.3s;
+    text-align: center;
+    padding-top: 10px;
+    text-decoration: none;
+}
+
+.Typer3 {
+    color: grey;
+    font-size: 20px;
+    letter-spacing: 3px;
+    right: 70px;
+    margin-top: 350px;
+    position: absolute;
+    border: 2px solid grey;
+    border-radius: 5px;
+    width: 120px;
+    height: 60px;
+    background-color: rgba(255, 255, 255, 0.03);
+    transition: 0.3s;
+    text-align: center;
+    padding-top: 10px;
+    text-decoration: none;
+}
+
+.t0line {
+    position: absolute;
+    width: 1vh;
+    height: 80px;
+    background-color: #aaa;
+    border-radius: 10px;
+    margin-left: 158px;
+    margin-top: 129px;
+}
+
+.t1line {
+    position: absolute;
+    width: 1vh;
+    height: 80px;
+    background-color: #aaa;
+    border-radius: 10px;
+    margin-left: 508px;
+    margin-top: 259px;
+}
+
+.t2line {
+    position: absolute;
+    width: 1vh;
+    height: 80px;
+    background-color: #aaa;
+    border-radius: 10px;
+    margin-left: 856px;
+    margin-top: 129px;
+}
+
+.t3line {
+    position: absolute;
+    width: 1vh;
+    height: 80px;
+    background-color: #aaa;
+    border-radius: 10px;
+    margin-left: 1236px;
+    margin-top: 259px;
+}
+
+.t1blob {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: crimson;
+    margin-left: 500px;
+    margin-top: 227px;
+    position: absolute;
+}
+
+.t0blob {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: crimson;
+    margin-left: 150px;
+    margin-top: 227px;
+    position: absolute;
+}
+
+.t2blob {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: crimson;
+    margin-left: 850px;
+    margin-top: 227px;
+    position: absolute;
+}
+
+.t3blob {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: crimson;
+    margin-left: 1228px;
+    margin-top: 227px;
+    position: absolute;
+}
+
+.Neil0 {
+    min-height: 220vh;
+    min-width: 220vh;
+    background: radial-gradient(ellipse at 50% -20%, rgba(35, 65, 85, 0.3), transparent 60%), radial-gradient(ellipse at 100% 100%, rgba(25, 35, 65, 0.25), transparent 45%), linear-gradient(135deg, #030609, #080d12, #010203);
+    position: relative;
+    overflow: hidden;
+    font-family: 'Orbitron', sans-serif;
+    z-index: 1;
+}
+
+.Neil0-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 50%;
+    margin-left: 1000px;
+    margin-top: 40PX;
+    width: 50VH;
+    height: 50vh;
+    object-fit: cover;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.Typer0head {
+    position: absolute;
+    color: #00d4ff;
+    font-size: 20px;
+    letter-spacing: 3px;
+    border: 2px solid #80aaff;
+    box-shadow: 0 0 30px #00d4ff;
+    border-radius: 5px;
+    width: 120px;
+    height: 60px;
+    margin-left: 640px;
+    margin-top: 80px;
+    background-color: rgba(255, 255, 255, 0.03);
+    transition: 0.3s;
+    padding-top: 10px;
+}
+
+.tyf1 {
+    padding-top: 200px;
+    color: #00d4ff;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.tyf1-1 {
+    padding-top: 80px;
+    color: #00d4ff;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.tyf2 {
+    padding-top: 20px;
+    color: crimson;
+    letter-spacing: 14px;
+    font-size: 32px;
+    font-family: 'New Rocker', cursive;
+    text-shadow: 0 0 25px crimson;
+
+}
+
+.tytf3 {
+    padding-top: 20px;
+    color: crimson;
+    letter-spacing: 14px;
+    font-size: 32px;
+    font-family: 'New Rocker', cursive;
+    text-shadow: 0 0 25px crimson;
+}
+
+.tytf4 {
+    padding-top: 20px;
+    color: #078ca7;
+    letter-spacing: 4px;
+    font-size: 18px;
+}
+
+.cons {
+    border-left: 2px solid #00d4ff;
+    letter-spacing: 4px;
+    background: linear-gradient(90deg, rgba(5, 198, 236, 0.12), transparent);
+    width: 600px;
+    height: 150px;
+    padding-top: 20px;
+    position: absolute;
+    margin-left: 420px;
+    margin-top: 50px;
+}
+
+.capac {
+    color: #00d4ff;
+    font-size: 12px;
+}
+
+.power {
+    color: wheat;
+    font-size: 32px;
+}
+
+.capab {
+    margin-top: 300px;
+    padding-top: 20px;
+    color: #00d4ff;
+    letter-spacing: 4px;
+    font-size: 22px;
+}
+
+.c1 {
+    margin-top: 30px;
+    padding-top: 20px;
+    color: #078ca7;
+    letter-spacing: 4px;
+    font-size: 16px;
+}
+
+.Neil1 {
+    min-height: 220vh;
+    min-width: 220vh;
+    background: radial-gradient(ellipse at 20% 80%, rgba(100, 12, 30, 0.25), transparent 45%), radial-gradient(ellipse at 90% 10%, rgba(70, 15, 45, 0.2), transparent 40%), linear-gradient(120deg, #030203, #10060b, #020102);
+    position: relative;
+    overflow: hidden;
+    font-family: 'Orbitron', sans-serif;
+    z-index: 1;
+}
+
+.Neil1-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 50%;
+    margin-left: 1000px;
+    margin-top: 40PX;
+    width: 50VH;
+    height: 50vh;
+    object-fit: cover;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.Typer1head {
+    position: absolute;
+    color: #00ff9d;
+    font-size: 20px;
+    letter-spacing: 3px;
+    border: 2px solid #00ff9d;
+    box-shadow: 0 0 30px #00ff9d;
+    border-radius: 5px;
+    width: 120px;
+    height: 60px;
+    margin-left: 640px;
+    margin-top: 80px;
+    background-color: rgba(255, 255, 255, 0.03);
+    transition: 0.3s;
+    padding-top: 10px;
+}
+
+.Tyf1 {
+    padding-top: 200px;
+    color: #00ff9d;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.Tyf1-1 {
+    padding-top: 80px;
+    color: #00ff9d;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.Tytf4 {
+    padding-top: 20px;
+    color: #06945d;
+    letter-spacing: 4px;
+    font-size: 18px;
+}
+
+.Cons {
+    border-left: 2px solid #00ff9d;
+    letter-spacing: 4px;
+    background: linear-gradient(90deg, #013320 50%, transparent 100%);
+    width: 600px;
+    height: 150px;
+    padding-top: 20px;
+    position: absolute;
+    margin-left: 420px;
+    margin-top: 50px;
+}
+
+.Capac {
+    color: #00ff9d;
+    font-size: 12px;
+}
+
+.Capab {
+    margin-top: 300px;
+    padding-top: 20px;
+    color: #00ff9d;
+    letter-spacing: 4px;
+    font-size: 22px;
+}
+
+.C1 {
+    margin-top: 30px;
+    padding-top: 20px;
+    color: #06945d;
+    letter-spacing: 4px;
+    font-size: 16px;
+}
+
+.Neil2 {
+    min-height: 220vh;
+    min-width: 220vh;
+    background: radial-gradient(ellipse at 20% 40%, rgba(24, 45, 92, 0.35), transparent 50%), radial-gradient(ellipse at 80% 70%, rgba(72, 25, 78, 0.18), transparent 55%), radial-gradient(circle at 50% 50%, #10101c, #030307 75%);
+    position: relative;
+    overflow: hidden;
+    font-family: 'Orbitron', sans-serif;
+    z-index: 1;
+}
+
+.Neil2-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 50%;
+    margin-left: 1000px;
+    margin-top: 40PX;
+    width: 50VH;
+    height: 50vh;
+    object-fit: cover;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.Typer2head {
+    position: absolute;
+    color: #ffae00;
+    font-size: 20px;
+    letter-spacing: 3px;
+    border: 2px solid #ffae00;
+    box-shadow: 0 0 30px #ffae00;
+    border-radius: 5px;
+    width: 120px;
+    height: 60px;
+    margin-left: 640px;
+    margin-top: 80px;
+    background-color: rgba(255, 255, 255, 0.03);
+    transition: 0.3s;
+    padding-top: 10px;
+}
+
+.Tyf1x {
+    padding-top: 200px;
+    color: #ffae00;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.Tyf1-1x {
+    padding-top: 80px;
+    color: #ffae00;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.Tytf4x {
+    padding-top: 20px;
+    color: #a77201;
+    letter-spacing: 4px;
+    font-size: 18px;
+}
+
+.Consx {
+    border-left: 2px solid #ffae00;
+    letter-spacing: 4px;
+    background: linear-gradient(90deg, #745e31 50%, transparent 100%);
+    width: 600px;
+    height: 150px;
+    padding-top: 20px;
+    position: absolute;
+    margin-left: 420px;
+    margin-top: 50px;
+}
+
+.Capacx {
+    color: #ffae00;
+    font-size: 12px;
+}
+
+.Capabx {
+    margin-top: 300px;
+    padding-top: 20px;
+    color: #ffae00;
+    letter-spacing: 4px;
+    font-size: 22px;
+}
+
+.C1x {
+    margin-top: 30px;
+    padding-top: 20px;
+    color: #a77201;
+    letter-spacing: 4px;
+    font-size: 16px;
+}
+
+.Neil3 {
+    min-height: 220vh;
+    min-width: 220vh;
+    background: radial-gradient(ellipse at 20% 40%, rgba(24, 45, 92, 0.35), transparent 50%), radial-gradient(ellipse at 80% 70%, rgba(72, 25, 78, 0.18), transparent 55%), radial-gradient(circle at 50% 50%, #10101c, #030307 75%);
+    position: relative;
+    overflow: hidden;
+    font-family: 'Orbitron', sans-serif;
+    z-index: 1;
+}
+
+.Neil3-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 50%;
+    margin-left: 1000px;
+    margin-top: 40PX;
+    width: 50VH;
+    height: 50vh;
+    object-fit: cover;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.Typer3head {
+    position: absolute;
+    color: #c77dff;
+    font-size: 20px;
+    letter-spacing: 3px;
+    border: 2px solid #c77dff;
+    box-shadow: 0 0 30px #c77dff;
+    border-radius: 5px;
+    width: 120px;
+    height: 60px;
+    margin-left: 640px;
+    margin-top: 80px;
+    background-color: rgba(255, 255, 255, 0.03);
+    transition: 0.3s;
+    padding-top: 10px;
+}
+
+.Tyf1y {
+    padding-top: 200px;
+    color: #c77dff;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.Tyf1-1y {
+    padding-top: 80px;
+    color: #c77dff;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.Tytf4y {
+    padding-top: 20px;
+    color: #6b05b9;
+    letter-spacing: 4px;
+    font-size: 18px;
+}
+
+.Consy {
+    border-left: 2px solid #c77dff;
+    letter-spacing: 4px;
+    background: linear-gradient(90deg, #55346e 50%, transparent 100%);
+    width: 600px;
+    height: 150px;
+    padding-top: 20px;
+    position: absolute;
+    margin-left: 420px;
+    margin-top: 50px;
+}
+
+.Capacy {
+    color: #c77dff;
+    font-size: 12px;
+}
+
+.Capaby {
+    margin-top: 300px;
+    padding-top: 20px;
+    color: #c77dff;
+    letter-spacing: 4px;
+    font-size: 22px;
+}
+
+.C1y {
+    margin-top: 30px;
+    padding-top: 20px;
+    color: #6b05b9;
+    letter-spacing: 4px;
+    font-size: 16px;
+}

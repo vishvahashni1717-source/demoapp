@@ -1,0 +1,200 @@
+.gggg{
+      background: linear-gradient(  to right in oklch,  oklch(14% 0.05 268) 0%,  oklch(25% 0.056 264) 25%,  oklch(34% 0.066 258) 75%,  oklch(70% 0.072 231) 100%)
+}
+.title1{
+    color: crimson;
+    font-family: 'New Rocker';
+    letter-spacing: 10PX;
+    margin-left: 110px;
+}
+.title2{
+    color: crimson;
+    font-family: 'New Rocker';
+    letter-spacing: 10PX;
+    margin-left: 145px;
+}
+.title3{
+    color: crimson;
+    font-family: 'New Rocker';
+    letter-spacing: 10PX;
+    margin-left: 140px;
+}
+.title4{
+    color: crimson;
+    font-family: 'New Rocker';
+    letter-spacing: 10PX;
+    margin-left: 170px;
+}
+.title5{
+    color: crimson;
+    font-family: 'New Rocker';
+    letter-spacing: 10PX;
+    margin-left: 140px;
+}
+.title6{
+    color: crimson;
+    font-family: 'New Rocker';
+    letter-spacing: 10PX;
+    margin-left: 150px;
+}
+.title7{
+    color: crimson;
+    font-family: 'New Rocker';
+    letter-spacing: 10PX;
+    margin-left: 150px;
+}
+.title8{
+    color: crimson;
+    font-family: 'New Rocker';
+    letter-spacing: 10PX;
+    margin-left: 140px;
+
+}
+.mercdes{
+          font-family: 'Orbitron';
+          letter-spacing: 10px;
+          color: grey;
+          font-size: 16px;
+          margin-bottom: 20px;
+}
+.vencdes{
+          font-family: 'Orbitron';
+          letter-spacing: 10px;
+          color: #ffe3a0;
+          font-size: 16px;
+          margin-bottom: 20px;
+
+}
+.eardes{
+          font-family: 'Orbitron';
+          letter-spacing: 10px;
+          color: #278cff;
+          font-size: 16px;
+          margin-bottom: 20px;
+}
+.mardes{
+          font-family: 'Orbitron';
+          letter-spacing: 10px;
+          color: #ffb080;
+          font-size: 16px;
+          margin-bottom: 20px;
+}
+.jupdes{
+          font-family: 'Orbitron';
+          letter-spacing: 10px;
+          color: #c58b58;
+          font-size: 16px;
+          margin-bottom: 20px;
+}
+.satdes{
+          font-family: 'Orbitron';
+          letter-spacing: 10px;
+          color: #b78b54;
+          font-size: 16px;
+          margin-bottom: 20px;
+}
+.urdes{
+          font-family: 'Orbitron';
+          letter-spacing: 10px;
+          color: #3babbc;
+          font-size: 16px;
+          margin-bottom: 20px;
+}
+.nepdes{
+  
+          font-family: 'Orbitron';
+          letter-spacing: 10px;
+          color: #1735ad;
+          font-size: 16px;
+          margin-bottom: 20px;
+}
+.FF{
+      font-family: 'Orbitron';
+      letter-spacing: 20px;
+      color: #a78bfa;
+      font-size: 30px;
+      text-shadow: 20px 10px 35px #714cff;
+      margin-bottom: 20px;
+}
+.desbg{
+       background:radial-gradient(ellipse at center, #101b3b 0%, #050817 50%, #010208 100%);
+}
+.ourmerc{
+    background: radial-gradient(circle at 30% 30%, #ddd, #777);
+    border: none;
+    transition: 0.2s;
+}
+.ourmerc:hover{
+      transform: scale(1.1) translateY(-10px);
+}
+.ourven{
+      background: radial-gradient(circle at 30% 30%, #ffe3a0, #bb6c32);
+      border: none;
+      transition: 0.2s;
+}
+.ourven:hover{
+      transform: scale(1.1) translateY(-10px);
+}
+.ourear{
+      background: radial-gradient(circle at 30% 30%, #9cf8ff, #1461e8, #06316b);
+      border: none;
+      transition: 0.2s;
+}
+.ourear:hover{
+      transform: scale(1.1) translateY(-10px);
+}
+.ourmar{
+      background: radial-gradient(circle at 30% 30%, #ffb080, #b52a18);
+      transition: 0.2s;
+      border: none;
+}
+.ourmar:hover{
+      transform: scale(1.1) translateY(-10px);
+}
+.ourjup{
+      background: repeating-linear-gradient(0deg, #c58b58,#e5bd83 5px, #d9a16c 15px);   
+      border: none;
+      transition: 0.2s;
+}
+.ourjup:hover{
+      transform: scale(1.1) translateY(-10px);
+}
+.oursat{
+      background: linear-gradient(135deg, #ffe0a0, #5a4224);
+      border: none;
+      transition: 0.2s;
+}
+.oursat:hover{
+      transform: scale(1.1) translateY(-10px);
+}
+.ourur{
+      background: radial-gradient(circle at 30% 30%, #c2ffff, #3babbc);
+      border: none;
+      transition: 0.2s;
+}
+.ourur:hover{
+      transform: scale(1.1) translateY(-10px);
+}
+.ournep{
+      background: radial-gradient(circle at 30% 30%, #9bc8ff, #1735ad);
+      border: none;
+      transition: 0.2s;
+}
+.ournep:hover{
+      transform: scale(1.1) translateY(-10px);
+}
+.wider-canvas {
+  --bs-offcanvas-width: 500px;
+}
+
+@media (max-width: 576px) {
+  .wider-canvas {
+    --bs-offcanvas-width: 100vw;
+  }
+}
+.alpha{
+  margin-top: 120px;
+  margin-bottom: 100px;
+  gap: 200px;
+
+}

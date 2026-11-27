@@ -1,0 +1,177 @@
+.wormhole-scene {
+  --space: #050711;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 360px;
+  overflow: hidden;
+  color: #d8f5ff;
+  background: radial-gradient(
+    ellipse at 50% 52%,
+    #18294a 0,
+    #0b1023 36%,
+    var(--space) 76%
+  );
+}
+
+.wormhole-starfield {
+  position: absolute;
+  z-index: -1;
+  inset: -30%;
+  opacity: 0.75;
+  background-image:
+    radial-gradient(1px 1px at 12% 24%, #fff 98%, transparent),
+    radial-gradient(1px 1px at 68% 16%, #bdeaff 98%, transparent),
+    radial-gradient(1.5px 1.5px at 88% 72%, #fff 98%, transparent),
+    radial-gradient(1px 1px at 32% 84%, #9ccfff 98%, transparent),
+    radial-gradient(1px 1px at 51% 40%, #fff 98%, transparent);
+  background-size: 190px 150px;
+  animation: star-drift 35s linear infinite;
+}
+
+.wormhole-tunnel {
+  position: relative;
+  width: min(72vw, 320px);
+  aspect-ratio: 1;
+  transform-style: preserve-3d;
+  perspective: 700px;
+  transform: rotateX(66deg) rotateZ(-12deg);
+  filter: drop-shadow(0 0 24px #56cfff55);
+}
+
+.wormhole-ring {
+  position: absolute;
+  border: 2px solid #87eaff;
+  border-radius: 50%;
+  box-shadow: 0 0 13px #46d9ff88, inset 0 0 12px #7c5dff66;
+  transform-style: preserve-3d;
+  animation: ring-throughput 2.8s ease-in-out infinite;
+}
+
+.wormhole-throat {
+  position: absolute;
+  inset: 37%;
+  border-radius: 50%;
+  background: #010208;
+  box-shadow: 0 0 20px 8px #040713, 0 0 45px 16px #8c49ff88;
+}
+
+.wormhole-accretion {
+  position: absolute;
+  z-index: 2;
+  left: -12%;
+  top: 39%;
+  width: 124%;
+  height: 22%;
+  border-radius: 50%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #52dfff,
+    #f8ffff,
+    #ffcb78,
+    #bb69ff,
+    transparent
+  );
+  filter: blur(7px);
+  opacity: 0.9;
+  transform: rotateX(-66deg) rotateZ(12deg);
+  animation: accretion-glow 2.4s ease-in-out infinite alternate;
+}
+
+.wormhole-lensing {
+  position: absolute;
+  width: 110px;
+  height: 190px;
+  border: 2px solid #9adfff55;
+  border-radius: 50%;
+  filter: blur(1px);
+  box-shadow: 0 0 22px #8a75ff44;
+  animation: lens-bend 4s ease-in-out infinite alternate;
+}
+
+.wormhole-lensing--left {
+  transform: translateX(-95px) rotate(-25deg);
+}
+
+.wormhole-lensing--right {
+  transform: translateX(95px) rotate(25deg);
+  animation-delay: -2s;
+}
+
+.wormhole-caption {
+  position: absolute;
+  bottom: 18px;
+  margin: 0;
+  color: #b8d9f2;
+  font: 600 11px/1.4 system-ui, sans-serif;
+  letter-spacing: 0.24em;
+  text-align: center;
+}
+
+.wormhole-caption span {
+  padding: 0 0.5em;
+  color: #63dcff;
+}
+
+@keyframes ring-throughput {
+  0% {
+    transform: translateZ(-100px) scale(0.38);
+    opacity: 0.12;
+  }
+
+  45% {
+    opacity: 0.95;
+  }
+
+  100% {
+    transform: translateZ(100px) scale(1.16);
+    opacity: 0.08;
+  }
+}
+
+@keyframes accretion-glow {
+  to {
+    opacity: 0.55;
+    filter: blur(12px);
+  }
+}
+
+@keyframes lens-bend {
+  to {
+    scale: 1.12 0.94;
+    opacity: 0.55;
+  }
+}
+
+@keyframes star-drift {
+  to {
+    background-position: 190px 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .wormhole-scene {
+    min-height: 300px;
+  }
+
+  .wormhole-tunnel {
+    width: min(78vw, 270px);
+  }
+
+  .wormhole-lensing {
+    width: 80px;
+    height: 150px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wormhole-scene *,
+  .wormhole-scene *::before,
+  .wormhole-scene *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
