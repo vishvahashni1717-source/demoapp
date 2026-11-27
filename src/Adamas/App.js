@@ -1,10 +1,8 @@
 import React from "react";
-import Loginform from "./Loginform";
 import 'bootstrap/dist/css/bootstrap.min.css';
 import TVA from "./TVA";
 import BootstrapNavcardtable from "./BootstrapNavcardtable";
 import Multi from "./Multi";
-import Sec2 from "./Sec2";
 export default function Adamas() {
     return (
         <div>

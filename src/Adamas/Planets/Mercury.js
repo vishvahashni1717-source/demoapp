@@ -2,7 +2,6 @@ import { useEffect } from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap/dist/js/bootstrap.bundle.min.js";
 import "./Celestial.css"
-import Anim from "../Animation/Anim";
 export default function Mercury() {
   useEffect(() => {}, []);
 

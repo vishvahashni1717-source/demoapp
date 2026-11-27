@@ -1,4 +1,3 @@
-import logo from './logo.svg';
 import './App.css';
 // import Apps from './01-FunctionalComponents/App';
 // import App2 from './02-classcomponents/App';

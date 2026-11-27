@@ -11,7 +11,6 @@ import Saturn from "./Planets/Saturn.js";
 import Uranus from "./Planets/Uranus.js";
 import Neptune from "./Planets/Neptune.js";
 import Loginform from "./Loginform";
-import Anim from "./Animation/Anim";
 function Home() {
   return (
     <div className="Homea">
